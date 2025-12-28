@@ -1,0 +1,141 @@
+/* TerenZero Brand Colors & Design System */
+:root {
+  /* Primary: Deep Navy Blue (Trust, Engineering) */
+  --ifm-color-primary: #0f3d64;
+  --ifm-color-primary-dark: #0d375a;
+  --ifm-color-primary-darker: #0c3355;
+  --ifm-color-primary-darkest: #0a2b46;
+  --ifm-color-primary-light: #124673;
+  --ifm-color-primary-lighter: #134e80;
+  --ifm-color-primary-lightest: #1a6ab0;
+
+  /* Secondary: Safety Orange (Action, Construction) */
+  --color-secondary: #ff8c00;
+  --color-secondary-hover: #e07b00;
+
+  /* Neutrals */
+  --ifm-background-color: #ffffff;
+  --ifm-font-color-base: #1c1e21;
+  
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+
+  /* Layout */
+  --ifm-container-width: 1200px;
+}
+
+[data-theme='dark'] {
+  /* Dark Mode adjustments */
+  --ifm-color-primary: #3d8cc7;
+  --ifm-color-primary-dark: #2d7bb4;
+  --ifm-color-primary-darker: #2871a7;
+  --ifm-color-primary-darkest: #1f6093;
+  --ifm-color-primary-light: #5ba3da;
+  --ifm-color-primary-lighter: #6aaee3;
+  --ifm-color-primary-lightest: #9bcbf4;
+
+  --ifm-background-color: #121212; /* Deeper black */
+  --ifm-font-color-base: #e0e0e0; /* Off-white text */
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Typography Overrides */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  color: var(--ifm-color-primary-darkest);
+}
+[data-theme='dark'] h1, [data-theme='dark'] h2, [data-theme='dark'] h3 {
+    color: var(--ifm-color-primary-lightest);
+}
+
+/* Button Overrides */
+.button--primary {
+    background-color: var(--ifm-color-primary);
+    border-color: var(--ifm-color-primary);
+}
+.button--secondary {
+    background-color: var(--color-secondary);
+    border-color: var(--color-secondary);
+    color: #fff;
+}
+.button--secondary:hover {
+    background-color: var(--color-secondary-hover);
+    border-color: var(--color-secondary-hover);
+}
+
+/* Custom Utilities */
+.hero-custom {
+    background: linear-gradient(rgba(15, 61, 100, 0.85), rgba(10, 43, 70, 0.9)), url('/img/hero.png');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 6rem 2rem;
+    text-align: center;
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+    margin-bottom: 2rem;
+}
+.hero-custom h1 {
+    color: white;
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+.hero-custom p {
+    font-size: 1.5rem;
+    max-width: 800px;
+    margin: 0 auto 2rem;
+    opacity: 0.95;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+.trust-signals {
+    background: #f4f6f8;
+    padding: 3rem 0;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+[data-theme='dark'] .trust-signals {
+    background: #1e1e1e;
+    border-bottom: 1px solid #333;
+    color: #e0e0e0;
+}
+
+.features-section {
+    padding: 4rem 0;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+    padding: 2rem;
+}
+
+.feature-card {
+    background: var(--ifm-card-background-color);
+    border: 1px solid var(--ifm-color-emphasis-200);
+    border-radius: 12px;
+    padding: 2.5rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    border-color: var(--ifm-color-primary);
+}
+
+.cta-button {
+    font-size: 1.2rem;
+    padding: 1rem 2rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: bold;
+}
+
+/* Utilities */
+.text--center { text-align: center; }
+.margin-top--lg { margin-top: 2rem; }
+.margin-bottom--lg { margin-bottom: 2rem; }
+
